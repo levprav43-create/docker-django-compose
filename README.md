@@ -39,8 +39,8 @@
     Content-Type: application/json
 
     {
-      \"name\": \"Тестовый item\",
-      \"description\": \"Описание\"
+      "name": "Тестовый item",
+      "description": "Описание"
     }
 
 ## Как остановить
@@ -57,3 +57,4 @@
     docker-compose logs -f backend
     docker-compose logs -f db
     docker-compose logs -f nginx
+
