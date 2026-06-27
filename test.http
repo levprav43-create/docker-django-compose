@@ -1,0 +1,14 @@
+### Получить все items
+GET http://localhost/api/items/
+
+### Создать новый item
+POST http://localhost/api/items/
+Content-Type: application/json
+
+{
+  "name": "Тестовый item из Docker Compose",
+  "description": "Описание тестового item"
+}
+
+### Получить конкретный item
+GET http://localhost/api/items/1/
